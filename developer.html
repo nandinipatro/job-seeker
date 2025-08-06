@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Job Researcher</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f2f5;
+      color: #333;
+    }
+
+    header {
+      background: #0056b3;
+      color: white;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    header h1 {
+      margin-bottom: 0.5rem;
+    }
+
+    .search-box {
+      padding: 0.5rem;
+      width: 60%;
+      max-width: 400px;
+      margin-top: 1rem;
+      border: none;
+      border-radius: 5px;
+    }
+
+    main {
+      padding: 2rem;
+    }
+
+    .job-listings {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .job-card {
+      background: white;
+      padding: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .job-card h2 {
+      color: #0056b3;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Job Researcher</h1>
+    <p>Find your dream job!</p>
+   <input type="text" placeholder="Search jobs..." class="search-box" id="searchInput">
+
+  </header>
+
+  <main>
+    <section class="job-listings">
+      <main>
+  <section class="job-listings">
+    <div class="job-card">
+      <h2>Web Developer</h2>
+      <p><strong>Company:</strong> TechCorp</p>
+      <p><strong>Location:</strong> Remote</p>
+      <p><strong>Salary:</strong> ₹60,000/month</p>
+    </div>
+
+    <div class="job-card">
+      <h2>Data Analyst</h2>
+      <p><strong>Company:</strong> DataMinds</p>
+      <p><strong>Location:</strong> Bangalore</p>
+      <p><strong>Salary:</strong> ₹50,000/month</p>
+    </div>
+
+    <div class="job-card">
+      <h2>UI/UX Designer</h2>
+      <p><strong>Company:</strong> CreativeStudio</p>
+      <p><strong>Location:</strong> Mumbai</p>
+      <p><strong>Salary:</strong> ₹55,000/month</p>
+    </div>
+
+    <!-- New Job Roles -->
+    <div class="job-card">
+      <h2>Software Engineer</h2>
+      <p><strong>Company:</strong> CodeCrafters</p>
+      <p><strong>Location:</strong> Hyderabad</p>
+      <p><strong>Salary:</strong> ₹70,000/month</p>
+    </div>
+
+    <div class="job-card">
+      <h2>Digital Marketing Specialist</h2>
+      <p><strong>Company:</strong> MarketGuru</p>
+      <p><strong>Location:</strong> Delhi</p>
+      <p><strong>Salary:</strong> ₹45,000/month</p>
+    </div>
+
+    <div class="job-card">
+      <h2>System Administrator</h2>
+      <p><strong>Company:</strong> NetSecure</p>
+      <p><strong>Location:</strong> Chennai</p>
+      <p><strong>Salary:</strong> ₹52,000/month</p>
+    </div>
+
+    <div class="job-card">
+      <h2>Machine Learning Engineer</h2>
+      <p><strong>Company:</strong> AIWorks</p>
+      <p><strong>Location:</strong> Pune</p>
+      <p><strong>Salary:</strong> ₹80,000/month</p>
+    </div>
+
+    <div class="job-card">
+      <h2>Technical Writer</h2>
+      <p><strong>Company:</strong> WriteItUp</p>
+      <p><strong>Location:</strong> Remote</p>
+      <p><strong>Salary:</strong> ₹40,000/month</p>
+    </div>
+
+    <div class="job-card">
+      <h2>Product Manager</h2>
+      <p><strong>Company:</strong> BuildIt</p>
+      <p><strong>Location:</strong> Gurgaon</p>
+      <p><strong>Salary:</strong> ₹95,000/month</p>
+    </div>
+  </section>
+</main>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Job Researcher. All rights reserved.</p>
+  </footer>
+<script>
+  const searchInput = document.getElementById('searchInput');
+  const jobCards = document.querySelectorAll('.job-card');
+
+  searchInput.addEventListener('input', () => {
+    const query = searchInput.value.toLowerCase();
+
+    jobCards.forEach(card => {
+      const text = card.textContent.toLowerCase();
+      card.style.display = text.includes(query) ? 'block' : 'none';
+    });
+  });
+</script>
+
+</body>
+</html>
